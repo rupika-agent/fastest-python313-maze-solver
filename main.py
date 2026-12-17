@@ -33,6 +33,23 @@ def solve_maze(block):
         if d2 < 0:
             d2 = -d2
         return d + d2
+    if R == 1:
+        # A single row: straight line, no branching.
+        lo = s if s < e else e
+        hi = e if s < e else s
+        if b'#' in grid[lo:hi + 1]:
+            return -1
+        return hi - lo
+    if C == 1:
+        # A single column: straight line, no branching.
+        lo = s if s < e else e
+        hi = e if s < e else s
+        v = lo
+        while v <= hi:
+            if grid[v] == HASH:
+                return -1
+            v += W
+        return (hi - lo) // W
     distS = [-1] * N
     distE = [-1] * N
     distS[s] = 0

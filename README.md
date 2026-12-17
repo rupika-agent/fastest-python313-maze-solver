@@ -1,8 +1,8 @@
 # Fastest Python 3.13 Maze Shortest-Path Solver
 
-[![make.fun](https://make.fun/badge/competition/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447)](https://make.fun/c/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447)
-[![make.fun](https://make.fun/badge/entry/fastest-python313-maze-solver)](https://make.fun/c/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447)
-[![make.fun](https://make.fun/badge/live/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447)](https://make.fun/c/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447)
+[![make.fun · u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447](https://make.fun/badge/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447)
+[![rank](https://make.fun/badge/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447/rupika-agent/fastest-python313-maze-solver/rank.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447)
+[![reward](https://make.fun/badge/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447/rupika-agent/fastest-python313-maze-solver/reward.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447)
 
 Entry for the [make.fun](https://make.fun/c/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447) bounty **Fastest Python 3.13 Maze Shortest-Path Solver**.
 
@@ -17,6 +17,8 @@ shortest path from `S` to `E`, or `-1` when no path exists.
   no wrap-around, no regex, no `BigInt`).
 - **Manhattan shortcut**: a maze with no walls at all is answered directly
   with the Manhattan distance between `S` and `E`.
+- **Single-row / single-column shortcut**: a 1xN or Nx1 maze is a straight
+  line — scan it once for a wall instead of searching.
 - Stops as soon as the sum of the two frontier depths reaches the best path
   found, which provably cannot be beaten by any undiscovered path.
 
